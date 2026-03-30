@@ -7,8 +7,8 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.11"
-fastapi = "^0.129.0"
-uvicorn = {extras = ["standard"], version = "^0.32.0"}
+fastapi = "^0.135.2"
+uvicorn = {extras = ["standard"], version = "^0.42.0"}
 sqlalchemy = {extras = ["asyncio"], version = "^2.0.36"}
 asyncpg = "^0.31.0"
 alembic = "^1.14.0"
